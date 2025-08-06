@@ -136,10 +136,7 @@ Essence Manager è un'applicazione web pura (PWA) che non richiede installazione
 
 Clona il repository:
 
-bash
-git clone https://github.com/tuoutente/essence-manager.git
-cd essence-manager
-Apri il file index.html nel tuo browser preferito (vedi Browser Supportati).
+Git Page:https://nerbero.github.io/Essence-manager/
 
 Alternative:
 
